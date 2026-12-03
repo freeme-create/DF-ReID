@@ -25,8 +25,7 @@ from .resnet_ibn_b import *
 from .shufflenetv2 import *
 from .inceptionresnetv2 import *
 from .bpbreid import *
-# from .clipreid_v2 import *
-from .clipreid_v3 import *
+from .clipreid import *
 from .profd import *
 
 __model_factory = {
